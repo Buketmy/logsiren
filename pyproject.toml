@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "logsiren"
+version = "0.1.0"
+description = "Finds attacks in web server access logs and shows which IPs made them"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Buket Akdemir"}]
+keywords = ["log", "access-log", "nginx", "apache", "security"]
+
+[project.scripts]
+logsiren = "logsiren.cli:main"
+
+[tool.setuptools]
+packages = ["logsiren"]
